@@ -1343,7 +1343,9 @@ standing out from the crown and temples in a soft rough halo, no fringe and the
 forehead fully exposed, no glasses, a pastel yellow top and mint-green bottoms. She is carried against her mother's shoulder.
 The child is past crying and worn out. Her eyes are simply open, quiet and
 unfocused, resting on nothing. The mother's shoulder line has dropped a little
-lower than in the previous panels - this is the only change in the adult. Do NOT
+lower than in the previous panels - no more than about 2% of the frame height,
+with her head position, her scale and her feet unchanged. This is the only change
+in the adult. Do NOT
 render the child as pitiful or as a spectacle of suffering.
 A digital wall clock hangs in the UPPER RIGHT of the frame, occupying the band
 from 6% to 16% of the frame height. Its display panel is COMPLETELY BLANK - an
@@ -1392,8 +1394,8 @@ comic is added later as an overlay.
 > ### 배치 2 종료 체크포인트 (C06~C14 확정 상태)
 > - **장소:** 집 거실(낮, C06~C11) -> 침실(밤, C12~C14). 다음은 같은 밤의 부엌(C15).
 > - **좌우 앵커 확정(C06):** 창=오른쪽 / 시연=오른쪽 / 방 안쪽·엄마=왼쪽. C08·C10에서 유지됨. **C17까지 유지한다.**
-> - **인물 상태:** 시연 - 만 4세, 파스텔 노랑 상의·민트 하의, 단발, 안경 없음, 시선은 늘 프레임 밖.
->   엄마 - 하나 묶음, 차콜 니트. **온전한 정면 얼굴은 아직 한 번도 나오지 않았다**(C17에서 최초이자 유일, 버즈아이).
+> - **인물 상태:** 시연 - 만 4세, 파스텔 노랑 상의·민트 하의, **낮은 묶음머리 + 잔머리 후광**(앞머리 없음·이마 노출), 안경 없음, 시선은 늘 프레임 밖.
+>   엄마 - 하나 묶음(**잔머리 없이 매끈하게**), 차콜 니트. **온전한 정면 얼굴은 아직 한 번도 나오지 않았다**(C17에서 최초이자 유일, 버즈아이).
 >   아빠 - **아직 미등장.** 다음 컷 C15가 첫 등장이며 뒷모습만.
 > - **소품:** 없음. 벽시계는 C12~C14 안에서만 존재하고 표시 패널은 비어 있다.
 > - **안개:** C06~C09 강도 1 -> C10 **역전** -> C11 **0** -> C12~C14 0.
@@ -1449,7 +1451,7 @@ ignore everything depicted in it.
 An unlit kitchen at night, eye-level camera, medium long shot taken from behind.
 The FATHER is in his late thirties: a large heavy build, broad back, thick
 neck with no narrowing between head and shoulders, short dark hair, a dark
-knit sweater. He stands at the sink on the RIGHT side of the frame, seen
+slate-grey round-neck knit sweater. He stands at the sink on the RIGHT side of the frame, seen
 strictly FROM BEHIND, drinking a glass of water. His face is NEVER visible - no
 profile, no three-quarter turn, no reflection of his face anywhere. Back of the
 head and shoulders only. He is calm and upright, not slumped, not theatrical.
@@ -1730,12 +1732,13 @@ ignore everything depicted in it.
 A man in a dark room, eye-level camera, medium close-up.
 The FATHER is in his late thirties: a large heavy build, broad back, thick
 neck with no narrowing between head and shoulders, short dark hair, a dark
-knit sweater. He is seen in THREE-QUARTER PROFILE ONLY, from the side and
+slate-grey round-neck knit sweater. He is seen in THREE-QUARTER PROFILE ONLY, from the side and
 slightly behind - never frontally. Do not draw a full frontal face: no pair of
 eyes facing the viewer, no readable frontal features. Only the line of his jaw
 and the line of his shoulder catch any light; everything else is dark.
 He is looking straight ahead, NOT toward anyone else. Nobody else is in frame.
-He occupies the LEFT side of the frame.
+His body mass and back fill the LEFT side of the frame, while his head and jaw
+sit in the right half.
 LIGHTING LOCK: the LEFT 55% of the frame - from the left edge to 55% width - is a
 very dark, flat, low-contrast area with no highlights, no patterned background and
 no props; his body reads there as an almost tonally uniform dark mass.
@@ -1825,7 +1828,7 @@ A high-angle close shot of two hands meeting at the centre of the frame, seen
 from above. Nothing else is in frame - no faces, no bodies, no room, no props.
 Same camera angle and same hand scale as the earlier panel of the mother's hands.
 On the LEFT, a man's hand: large, square, blunt-knuckled, and at the wrist the
-cuff of a coarse dark navy knit with a visibly thicker rib cuff. It is entering the frame from outside, reaching in.
+cuff of a coarse dark slate-grey knit with a visibly thicker ribbed edge. It is entering the frame from outside, reaching in.
 On the RIGHT, the MOTHER's hand: short unpainted nails, prominent knuckles, thin
 unadorned fingers, no rings, no watch, the cuff of a charcoal-grey knit sweater.
 It is half submerged in fog - the fog thins and gives way where his hand arrives,
@@ -2590,5 +2593,26 @@ C25,9:16,86,center
 |---|---|---|---|---|
 | A | 🟡 (출고 조건) | C18 | `LIGHTING LOCK` 문장을 **두 문장으로 분리**. v2는 lit edge의 좌표(58~78%)가 "좌측 55%"를 설명하는 절 안에 끼어 있어 **한 문장이 스스로를 부정**했다 — "좌측 55% 안에서 그를 드러내는 유일한 것이 lit edge인데 그 lit edge는 55% 바깥에 있다". 값은 옳았으나 **소속 절이 틀렸다.** 소속을 끊어 어두운 면(좌측 55%)과 lit edge(58~78%)를 각각 독립 문장으로 선언했다. **수치·좌우·설계값 변경 없음, 문장 재배열만** | ✅ |
 | B | 🟢 | C19 · 엄마 9컷 | 표현 중복(`cuff … rib cuff` / `gathered … gathered`) — **검수가 "출고 차단 사유 아님, 모델도 오해하지 않는다"로 판정**. 생성 착수 직전에 9컷 동일 문자열을 건드리는 회귀 위험이 이득보다 크다고 판단해 **의도적으로 보류**. 다음 회차 프롬프트 작성 시 반영 | ⏸ 보류 |
+
+### v3-b — 독립 검수자 B 지적 반영
+
+검수자 A(문자열 대조)와 B(ref 문서 정합)를 각각 투입했더니 **서로 다른 것을 찾았다.**
+아래는 B만 잡아낸 것들이다.
+
+| # | 심각도 | 컷 | 무엇을 | 반영 |
+|---|---|---|---|---|
+| B | 🟡 | C19 | 아빠 소매 `coarse dark **navy** knit` → **`coarse dark slate-grey knit`**. **1차 🔴#1과 똑같은 실패 클래스(프롬프트 ↔ ref 충돌)의 재발**이었다 — `ref_dad.png` 확정 의상은 `dark slate grey round-neck knit sweater and deep navy cotton trousers`이고 **네이비는 바지 색이지 니트 색이 아니다.** 게다가 `10_character_ref_prompts.md` 체크리스트는 아빠 뒷모습 동일인 판정 기준을 **「니트 색」**으로 못박았다. 실루엣 차별은 질감(coarse·두꺼운 골지)만으로 이미 달성되므로 색까지 바꿀 필요가 없었다. 검수자 A는 "네이비↔차콜로 갈림 ✅"으로 통과시켰다 — **ref 문서를 대조하지 않으면 보이지 않는 결함** | ✅ |
+| E | 🟢 | C15·C18 | 아빠 니트 `a dark knit sweater` → **`a dark slate-grey round-neck knit sweater`**. C19와 함께 세 컷이 한 벌이 된다 | ✅ |
+| A-보강 | 🟡 | C18 | `He occupies the LEFT side of the frame.` → **`His body mass and back fill the LEFT side of the frame, while his head and jaw sit in the right half.`** 몸=왼쪽 / 얼굴 정보=오른쪽을 모델이 오해할 수 없게 못박는다 | ✅ |
+| D | 🟢 | C14 | 어깨 드롭에 수치 한정 추가 — **`no more than about 2% of the frame height, with her head position, her scale and her feet unchanged`**. 픽셀 매치컷 트리오에서 유일하게 허용된 변화이므로 폭을 묶는다 | ✅ |
+| C | 🟡 | 배치2 체크포인트 | 인계 기록에 **「단발」이 그대로 남아 있었다** — 🔴#1의 오염원과 같은 표기다. 코드블록 밖이라 이미지 모델에는 안 가지만 **2화·continuity-keeper가 읽는 기록**이고, 상류 설계표는 정정됐는데 이 문서만 남아 어긋나 있었다. 시연 「낮은 묶음머리 + 잔머리 후광」, 엄마 「잔머리 없이 매끈하게」로 정정 | ✅ |
+
+### C14 어깨 문장 — **수용, 유지**
+
+내가 "설계에 없던 변화"로 의심해 판정을 맡겼으나 **전제가 틀렸다.**
+`11_panel_plan.md` §1 **C14 행 장면 열**에 *"엄마의 어깨선**만** 조금 더 내려갔다"*로 범위 한정 조사까지 붙여 명시돼 있다.
+내가 인용한 "변하는 것은 시계 숫자와 아이의 각성 상태뿐"은 **C13 행의 인물 열**이며, C13의 제약을 C14에 잘못 적용한 것이었다.
+
+연출적으로도 유지가 옳다 — **벽시계 숫자는 오버레이라 그림에 그려지지 않으므로**, 이미지 안에서 시간 경과를 나르는 것은 아이의 각성 상태 하나뿐이다. 아이는 「울다 → 그침 → 지쳐 눈만 뜸」으로 잦아드는 방향이라, 어른 쪽에 아무 변화가 없으면 세 컷이 「아이가 조용해졌다」로 읽혀 나레이션 〈일주일에 닷새〉의 **누적이 그림에서 사라진다.** 어깨선 2%가 그 누적을 진다.
 
 **출고 조건 해소. 26컷 전량 생성 착수 가능.**
